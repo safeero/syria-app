@@ -4,7 +4,7 @@ import 'package:permission_handler/permission_handler.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 // ضع هنا App ID الخاص بحسابك في Agora
-const String agoraAppId = 'YOUR_AGORA_APP_ID';
+const String agoraAppId = '5c90daf6cf7d4a51aa5501fc89cdb148';
 
 void main() {
   runApp(const SyriaApp());
